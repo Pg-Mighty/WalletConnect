@@ -68,7 +68,8 @@ function Send(){
         <input type="text" id="2" placeholder="Enter address" />
         <button onClick={sendEth}>
             Send
-        </button>
+        </button><br></br>
+        {hash}
          </div>);
 }
 
