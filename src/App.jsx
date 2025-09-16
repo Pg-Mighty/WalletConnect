@@ -65,7 +65,7 @@ function Send(){
 
 
     return( <div>
-        <input type="text" id="2" placeholder="Enter address" />
+        <input type="text" id="2" placeholder="Entder address" />
         <button onClick={sendEth}>
             Send
         </button><br></br>
