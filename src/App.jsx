@@ -59,7 +59,7 @@ function Send(){
 
         sendTransaction({
             to: document.getElementById("2").value,
-            value: 1000000000
+            value: 100000000
         })
     }
 
